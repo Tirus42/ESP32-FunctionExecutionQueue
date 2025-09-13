@@ -1,0 +1,21 @@
+{
+  "name": "FunctionExecutionQueue",
+  "version": "1.0.0",
+  "description": "A simple queue implementation of std::function to execute functions deferred or inside another thread. All operations are thread safe.",
+  "keywords": "multithreading, deferred-execution, function-execution",
+  "repository":
+  {
+    "type": "git",
+    "url": "https://github.com/Tirus42/ESP32-FunctionExecutionQueue.git"
+  },
+  "authors":
+  [
+    {
+      "name": "Tirus"
+    }
+  ],
+  "license": "GPL-3.0-or-later",
+  "homepage": "https://github.com/Tirus42/ESP32-FunctionExecutionQueue",
+  "frameworks": "arduino",
+  "platforms": "espressif32"
+}
